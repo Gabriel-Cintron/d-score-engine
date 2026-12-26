@@ -1,0 +1,87 @@
+schemaVersion: 1
+apparatus: horizontal-bar
+elements:
+  - id: hb:mag-9001
+    name: Flight A
+    code:
+      group: 2
+      number: 9001
+    difficulty: C
+    traits:
+      - flight
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: hb:mag-9002
+    name: Flight B
+    code:
+      group: 2
+      number: 9002
+    difficulty: C
+    traits:
+      - flight
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: hb:mag-9003
+    name: Flight C
+    code:
+      group: 2
+      number: 9003
+    difficulty: D
+    traits:
+      - flight
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: hb:mag-9004
+    name: Flight D
+    code:
+      group: 2
+      number: 9004
+    difficulty: E
+    traits:
+      - flight
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: hb:mag-9005
+    name: Flight E
+    code:
+      group: 2
+      number: 9005
+    difficulty: F
+    traits:
+      - flight
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: hb:mag-9006
+    name: Exit
+    code:
+      group: 4
+      number: 9006
+    difficulty: D
+    traits: []
+    families: []
+    roles:
+      - dismount
+    aliases: []
+    source:
+      documentId: demo
+      page: 1

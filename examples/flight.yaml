@@ -1,0 +1,11 @@
+apparatus: horizontal-bar
+occurrences:
+  - { occurrenceId: a, elementId: hb:mag-9001 }
+  - { occurrenceId: b, elementId: hb:mag-9002 }
+  - { occurrenceId: c, elementId: hb:mag-9003 }
+  - { occurrenceId: d, elementId: hb:mag-9004 }
+  - { occurrenceId: e, elementId: hb:mag-9005 }
+  - { occurrenceId: exit, elementId: hb:mag-9006 }
+# Remove the following connection to see the four-flight cap.
+relationships:
+  - { kind: connection, connectionId: pair, occurrenceIds: [a, b] }

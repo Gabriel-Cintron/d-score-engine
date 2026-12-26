@@ -1,0 +1,47 @@
+schemaVersion: 1
+apparatus: pommel-horse
+elements:
+  - id: ph:mag-9001
+    name: Orbit
+    code:
+      group: 2
+      number: 9001
+    difficulty: B
+    traits:
+      - flop-circle
+      - separator
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: ph:mag-9002
+    name: Shift
+    code:
+      group: 2
+      number: 9002
+    difficulty: B
+    traits:
+      - flop-dsa
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: ph:mag-9003
+    name: Turn
+    code:
+      group: 2
+      number: 9003
+    difficulty: C
+    traits:
+      - flop-russian
+      - location
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1

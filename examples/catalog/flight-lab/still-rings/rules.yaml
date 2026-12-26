@@ -1,0 +1,19 @@
+schemaVersion: 1
+apparatus: still-rings
+sources:
+  - documentId: demo
+    pages:
+      - 1
+finalPositionFamilyPrefix: position
+maximumConsecutiveStrength: 2
+separator:
+  excludedTraits: []
+  group: 1
+  minimumDifficulty: C
+strengthGroups:
+  - 2
+swingHandstandRequirementTrait: vertical
+upgradeConnection:
+  increment: 0.1
+  sourceTrait: entry
+  targetTrait: target

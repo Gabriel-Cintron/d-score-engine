@@ -1,0 +1,16 @@
+schemaVersion: 1
+kind: fig-vault
+id: launch
+description: The fictional Launch has a base value of 3.2.
+rulesetId: flight-lab
+evaluatorId: fig-2025-2028.vault
+routine:
+  apparatus: vault
+  vaultId: vt:mag-9001
+expected:
+  total: 3.2
+  vaultDifficulty: 3.2
+  bonus: 0
+  vaultId: vt:mag-9001
+  awards: []
+  warnings: []

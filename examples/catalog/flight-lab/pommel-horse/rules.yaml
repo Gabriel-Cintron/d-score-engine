@@ -1,0 +1,17 @@
+schemaVersion: 1
+apparatus: pommel-horse
+sources:
+  - documentId: demo
+    pages:
+      - 1
+occurrenceQualifiers:
+  russianLocation:
+    requiredTrait: location
+    options:
+      - left
+      - right
+sequenceSeparatorTrait: separator
+sequenceTypes:
+  flop: flop
+  combined: combined
+specialLimits: []

@@ -1,0 +1,45 @@
+schemaVersion: 1
+apparatus: parallel-bars
+elements:
+  - id: pb:mag-9001
+    name: Transfer
+    code:
+      group: 1
+      number: 9001
+    difficulty: B
+    traits:
+      - entry
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: pb:mag-9002
+    name: Catch
+    code:
+      group: 2
+      number: 9002
+    difficulty: D
+    traits:
+      - target
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: pb:mag-9003
+    name: Support
+    code:
+      group: 1
+      number: 9003
+    difficulty: A
+    traits:
+      - static
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1

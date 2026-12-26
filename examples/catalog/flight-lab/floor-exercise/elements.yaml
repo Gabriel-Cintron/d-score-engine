@@ -1,0 +1,33 @@
+schemaVersion: 1
+apparatus: floor-exercise
+elements:
+  - id: fx:mag-9001
+    name: Balance
+    code:
+      group: 1
+      number: 9001
+    difficulty: A
+    traits:
+      - balance
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: fx:mag-9002
+    name: Finish
+    code:
+      group: 3
+      number: 9002
+    difficulty: D
+    traits:
+      - finish
+      - acrobatic
+    families: []
+    roles:
+      - dismount
+    aliases: []
+    source:
+      documentId: demo
+      page: 1

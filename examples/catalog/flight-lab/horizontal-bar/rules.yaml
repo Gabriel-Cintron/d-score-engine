@@ -1,0 +1,17 @@
+schemaVersion: 1
+apparatus: horizontal-bar
+sources:
+  - documentId: demo
+    pages:
+      - 1
+connection:
+  flightFlight:
+    - minimumFirst: D
+      minimumSecond: E
+      value: 0.2
+  flightWithNonFlight: []
+fifthFlight:
+  connectedMinimumDifficulty: C
+  group: 2
+  maximumWhenQualified: 5
+specialLimits: []

@@ -1,0 +1,17 @@
+schemaVersion: 1
+apparatus: vault
+elements:
+  - id: vt:mag-9001
+    name: Launch
+    code:
+      group: 1
+      number: 9001
+    difficulty: 3.2
+    traits:
+      - aerial
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1

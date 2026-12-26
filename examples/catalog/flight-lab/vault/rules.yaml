@@ -1,0 +1,6 @@
+schemaVersion: 1
+apparatus: vault
+sources:
+  - documentId: demo
+    pages:
+      - 1

@@ -1,0 +1,33 @@
+schemaVersion: 1
+apparatus: still-rings
+elements:
+  - id: sr:mag-9001
+    name: Rise
+    code:
+      group: 1
+      number: 9001
+    difficulty: C
+    traits:
+      - entry
+      - vertical
+    families: []
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1
+  - id: sr:mag-9002
+    name: Hold
+    code:
+      group: 2
+      number: 9002
+    difficulty: D
+    traits:
+      - target
+    families:
+      - position-east
+    roles: []
+    aliases: []
+    source:
+      documentId: demo
+      page: 1

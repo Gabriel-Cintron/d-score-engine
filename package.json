@@ -1,0 +1,23 @@
+{
+  "name": "d-score-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "packageManager": "pnpm@11.21.0",
+  "engines": {
+    "node": ">=22.22.0 <23",
+    "pnpm": "11.21.0"
+  },
+  "scripts": {
+    "demo": "pnpm --filter @d-score-gymnastics/rulesets demo",
+    "test": "vitest run",
+    "check": "prettier --check . && pnpm -r typecheck && vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "~6.0.3",
+    "vitest": "4.1.10",
+    "prettier": "3.9.6"
+  }
+}

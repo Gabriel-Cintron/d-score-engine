@@ -1,0 +1,42 @@
+schemaVersion: 1
+id: flight-lab
+name: Flight lab (fictional teaching data)
+discipline: mens-artistic-gymnastics
+authority:
+  name: D-Score examples
+  url: https://github.com/Gabriel-Cintron/d-score-engine
+authoritativeRulesUrl: https://www.gymnastics.sport/site/rules/
+catalogWording:
+  profile: independent-public
+  revision: 2026-12-01
+cycle: 2025-2028
+dataVersion: 1.0.0
+dataRevision: 2026-12-01
+status: draft
+apparatus:
+  - floor-exercise
+  - pommel-horse
+  - still-rings
+  - vault
+  - parallel-bars
+  - horizontal-bar
+catalogCoverage:
+  expectedElements:
+    floor-exercise: 2
+    pommel-horse: 3
+    still-rings: 2
+    vault: 1
+    parallel-bars: 3
+    horizontal-bar: 6
+  officialPublicationCutoff: 2026-08-10
+difficultyScale:
+  A: 0.1
+  B: 0.2
+  C: 0.3
+  D: 0.4
+  E: 0.5
+  F: 0.6
+sources:
+  - id: demo
+    title: Flight lab example data (fictional)
+    url: https://github.com/Gabriel-Cintron/d-score-engine/tree/main/examples

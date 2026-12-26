@@ -1,0 +1,12 @@
+schemaVersion: 1
+apparatus: parallel-bars
+sources:
+  - documentId: demo
+    pages:
+      - 1
+healyUpgrade:
+  excludedSourceTrait: static
+  sourceTrait: entry
+  targetTrait: target
+  incrementPerElement: 0.1
+specialLimits: []

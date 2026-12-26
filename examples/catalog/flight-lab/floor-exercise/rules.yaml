@@ -1,0 +1,15 @@
+schemaVersion: 1
+apparatus: floor-exercise
+sources:
+  - documentId: demo
+    pages:
+      - 1
+balanceRequirementTrait: balance
+dismountRequiredTrait: finish
+specialLimits: []
+connection:
+  minimumFirstDifficulty: C
+  minimumPartnerDifficulty: C
+  highPartnerMinimum: E
+  highValue: 0.2
+  standardValue: 0.1
